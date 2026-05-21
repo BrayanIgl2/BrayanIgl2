@@ -70,8 +70,10 @@ I recently completed an internship at **Imatia Innovation** where I built a full
 
 ## 📊 GitHub Stats
 
-![Brayan's GitHub stats](https://github-readme-stats.vercel.app/api?username=BrayanIgl2&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BrayanIgl2&layout=compact&theme=github_dark&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BrayanIgl2&theme=github_dark)
+
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BrayanIgl2&theme=github_dark)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BrayanIgl2&theme=github_dark)
 
 ---
 
