@@ -1,4 +1,3 @@
-# Hey, I'm Brayan 👋
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=700&lines=Junior+Backend+Developer;Java+%26+Spring+Boot;Vigo,+Spain+%F0%9F%87%AA%F0%9F%87%B8)
 
@@ -14,7 +13,7 @@
 
 I'm a backend developer focused on building clean, well-structured REST APIs using **Java** and **Spring Boot**. I enjoy working with real-world constraints — authentication, database design, layered architecture — and care about writing maintainable, tested code.
 
-I recently completed an internship at Imatia Innovation where I contributed to the development of a fullstack management application used in a real business environment.
+
 
 - 🔭 Currently working on: [spring-feature-cli](https://github.com/BrayanIgl2/spring-feature-cli) — a CLI tool to scaffold feature-based Spring Boot projects
 - 🌱 Learning: Docker, testing with JUnit/Mockito, CI/CD basics
