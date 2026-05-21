@@ -1,5 +1,7 @@
 # Hey, I'm Brayan 👋
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=700&lines=Junior+Backend+Developer;Java+%26+Spring+Boot;Vigo,+Spain+%F0%9F%87%AA%F0%9F%87%B8)
+
 **Junior Backend Developer · Java & Spring Boot · Vigo, Spain 🇪🇸**
 
 [![Email](https://img.shields.io/badge/Email-iglesiasbrayan2%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:iglesiasbrayan2@gmail.com)
@@ -7,11 +9,12 @@
 
 ---
 
+
 ## 🙋‍♂️ About me
 
-I'm a junior backend developer focused on building clean, well-structured REST APIs using **Java** and **Spring Boot**. I enjoy working with real-world constraints — authentication, database design, layered architecture — and care about writing maintainable, tested code.
+I'm a backend developer focused on building clean, well-structured REST APIs using **Java** and **Spring Boot**. I enjoy working with real-world constraints — authentication, database design, layered architecture — and care about writing maintainable, tested code.
 
-I recently completed an internship at **Imatia Innovation** where I built a full production-ready fullstack management app. I'm actively looking for my next opportunity to keep growing.
+I recently completed an internship at Imatia Innovation where I contributed to the development of a fullstack management application used in a real business environment.
 
 - 🔭 Currently working on: [spring-feature-cli](https://github.com/BrayanIgl2/spring-feature-cli) — a CLI tool to scaffold feature-based Spring Boot projects
 - 🌱 Learning: Docker, testing with JUnit/Mockito, CI/CD basics
@@ -67,15 +70,7 @@ I recently completed an internship at **Imatia Innovation** where I built a full
 `Java` · `Spring Boot` · `Fullstack` · `Team Project`
 
 ---
-
-## 📊 GitHub Stats
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BrayanIgl2&theme=github_dark)
-
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BrayanIgl2&theme=github_dark)
-![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BrayanIgl2&theme=github_dark)
-
----
+[![My Skills](https://skillicons.dev/icons?i=java,spring,nodejs,js,git)](https://skillicons.dev)
 
 *Open to junior backend roles — feel free to reach out!*
 [iglesiasbrayan2@gmail.com](mailto:iglesiasbrayan2@gmail.com)
